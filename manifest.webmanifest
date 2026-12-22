@@ -1,0 +1,33 @@
+{
+ "name": "야구 단장",
+ "short_name": "야구 단장",
+ "description": "드래프트로 팀을 짜고, 계약하고, 키우고, 우승시켜. 설치 없이 바로 하는 도트 야구 구단 운영 게임.",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0e1b20",
+ "theme_color": "#0b1519",
+ "categories": [
+  "games",
+  "sports"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
